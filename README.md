@@ -1,1 +1,1 @@
-# The-Bomberman-Game-algo
+# The-Bomberman-Game-algoThe function simulates the Bomberman game by recognizing that after a few cycles, the grid follows a repeating explosion pattern. Depending on the time step n, it either returns the original grid, a fully bombed grid, or one of two repeating explosion states.
